@@ -23,7 +23,8 @@ This project is an interactive Power BI dashboard that segments customers using 
 - K-Means Clustering
 
 ## 📷 Dashboard Preview
-![Dashboard](Screenshot 2026-08-13 121315.png)
+## 📷 Dashboard Preview
+![Dashboard](Screenshot%202026-08-13%20121315.png)
 
 ## 📂 Files
 - `.pbix` → Power BI Dashboard
